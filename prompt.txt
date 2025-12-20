@@ -2,3 +2,12 @@ URGENT SECURITY FIX REQUIRED.
 vul name
 Context:
 "<p>The response does not protect against 'ClickJacking' attacks. It should include either Content-Security-Policy with 'frame-ancestors' directive or X-Frame-Options.</p>",
+URGENT SECURITY TASK.
+Vulnerability: ClickJacking Vulnerability
+
+Details:
+<p>The response does not protect against 'ClickJacking' attacks. It should include either Content-Security-Policy with 'frame-ancestors' directive or X-Frame-Options.</p>
+
+Mission:
+1. Fix the vulnerability in the code.
+2. Do not break existing features.
